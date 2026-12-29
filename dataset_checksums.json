@@ -1,0 +1,70 @@
+{
+  "Twosides/ddis.csv": {
+    "bytes": 195711828,
+    "sha256": "fabe4acef408fac9abaf8f7316d171ab0b345ac3a8c951226a064762fd4df524"
+  },
+  "Twosides/drug_smiles.csv": {
+    "bytes": 44437,
+    "sha256": "c705b134cec0a6bea32bed85209598fb434c3967812a775c5c9a7136ac88ca87"
+  },
+  "HODDI_v2/dictionary/DrugBankID2SMILES.csv": {
+    "bytes": 908276,
+    "sha256": "19ca03876affb0a490f4cd979bac090f16c9ca16d4704ba3778485cd92b76e56"
+  },
+  "HODDI_v2/positive_samples/2_drug.csv": {
+    "bytes": 37211329,
+    "sha256": "78f960356b04ece30640678bd74bcd467bfb3749e5719dcbdfc6083774a735dc"
+  },
+  "HODDI_v2/positive_samples/3_drug.csv": {
+    "bytes": 18519030,
+    "sha256": "639da5d3b432d5e95757cbbe48fe0023348fc2d6105c100ee713c2aef10a613c"
+  },
+  "HODDI_v2/positive_samples/4_drug.csv": {
+    "bytes": 6017186,
+    "sha256": "ab55209cc2af769562a1daacd8d1d9046aeaa72f9b1fa3b834703e4b63ee5c8d"
+  },
+  "HODDI_v2/positive_samples/5_drug.csv": {
+    "bytes": 1991414,
+    "sha256": "59ef79d781cc81042cc0b67bbc155f685e2e336c4a04dd21b7ff8cadcf522400"
+  },
+  "HODDI_v2/positive_samples/6_drug.csv": {
+    "bytes": 815505,
+    "sha256": "0fd42d59adeb8c7d1dd3a3518a7ee01fe81a2978b346bb76f2e7208bd0b1d6d7"
+  },
+  "HODDI_v2/positive_samples/7_drug.csv": {
+    "bytes": 442688,
+    "sha256": "31b780244aa3b538af97c9800126a1a4d8611037902f460e3a2a1edc01785825"
+  },
+  "HODDI_v2/positive_samples/8_drug.csv": {
+    "bytes": 288024,
+    "sha256": "8d55767d07735f4dc9ec6a1c21b9e90479b3545c90ebd165795ed483945f9b61"
+  },
+  "HODDI_v2/negative_samples/2_drug.csv": {
+    "bytes": 37723707,
+    "sha256": "8d71684f6d133cd54391ef48f675266d9cddfd28dbb4a8acc8a9d02531d7cb01"
+  },
+  "HODDI_v2/negative_samples/3_drug.csv": {
+    "bytes": 18755478,
+    "sha256": "4687a8eb5f6a0f3ec752f71875641e9f92101e4d1f4facbf5aa967011d259224"
+  },
+  "HODDI_v2/negative_samples/4_drug.csv": {
+    "bytes": 6089252,
+    "sha256": "9171061a19c87615ab8c080c7a8b4f984947f4e0bec6d5909604e225265bc1b2"
+  },
+  "HODDI_v2/negative_samples/5_drug.csv": {
+    "bytes": 2013858,
+    "sha256": "f717314d07ce5ba6cb8861c36e5f73b6ce17f9db682d4677ae37da35fe7c4649"
+  },
+  "HODDI_v2/negative_samples/6_drug.csv": {
+    "bytes": 824217,
+    "sha256": "3c8118825fb97ba437c99e58ec5df57287d2968a7ba9a64811668142dcd969d2"
+  },
+  "HODDI_v2/negative_samples/7_drug.csv": {
+    "bytes": 447148,
+    "sha256": "5d727c5c3db2975e9035e3a0018f51f4b569c888ba8a7f9d5f8b389f1abddd61"
+  },
+  "HODDI_v2/negative_samples/8_drug.csv": {
+    "bytes": 290770,
+    "sha256": "c7ab7d5cdce105ff3a1323919c48a19c4ed9dfaad18c50c2eb27a226e38d966a"
+  }
+}

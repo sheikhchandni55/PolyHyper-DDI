@@ -1,0 +1,11 @@
+combo,se,drug_count,labels_present,source_files
+DB00451|DB00989,C0231218,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB00476|DB02325,C0027424,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB00480|DB00736,C0231528,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB00537|DB00927,C0030193,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB00688|DB14644,C0035078,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB00758|DB01118,C0233514,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB00924|DB00996,C0018681,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB01024|DB14646,C0032768,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB01104|DB01217,C0043094,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
+DB01128|DB02325,C0917799,2,"[0, 1]","['negative_samples/2_drug.csv', 'positive_samples/2_drug.csv']"
